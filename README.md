@@ -30,10 +30,10 @@ Each project appears twice in `index.html`. Featured projects get an `article.fc
 
 ## Project order
 
-Newest and earning first: mkTV, JobCairn, Gymnom, XOtale, Keepwatch, Agentic Skill Deck, VisaRadar, Ludo Raja, then the earlier 2019 to 2024 projects. Keep the JSON-LD `ItemList` in the same order.
+Newest and earning first: mkTV, JobCairn, Gymnom, XOtale, Keepwatch, Perch, Agentic Skill Deck, VisaRadar, Ludo Raja, then the earlier 2019 to 2024 projects. Keep the JSON-LD `ItemList` in the same order.
 
 - Gymnom and XOtale are paid products with a free option. They get their own `./products --paid` window above Featured and are never labelled open source.
-- Featured shows mkTV, JobCairn, Keepwatch and Agentic Skill Deck.
+- Featured shows mkTV, JobCairn, Keepwatch, Perch and Agentic Skill Deck.
 - The `./coming-up` window lists the LLM, AI agent and robotics pillars as coming soon. Add real projects to All projects when they ship (`data-cat="ai"` or `"robotics"`), and don't list anything that hasn't shipped.
 
 ## Logo
