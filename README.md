@@ -2,6 +2,8 @@
 
 Source for [laxsociety.github.io](https://laxsociety.github.io): open-source apps, built in public by [JKL404](https://github.com/JKL404).
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/laxsociety)
+
 - GitHub: https://github.com/LaxSociety
 - YouTube: https://www.youtube.com/@laxsociety
 
