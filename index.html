@@ -535,9 +535,9 @@ a.by:hover{text-decoration-color:var(--green)}
 .shell-in:focus-within{outline:2px solid var(--green);outline-offset:6px;border-radius:4px}
 
 /* footer */
-footer{border-top:1px solid var(--line);padding:28px 0 40px;margin-top:28px;color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:28px 0 104px;margin-top:28px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
-footer nav{display:flex;gap:6px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px}
 footer nav a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;padding:8px 10px;border-radius:8px;font-family:var(--mono);font-size:13px}
 footer nav a:hover{color:var(--text);background:#ffffff0d}
 footer .f-brand{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px}
@@ -992,6 +992,7 @@ footer .f-brand img{width:28px;height:28px;border-radius:6px;image-rendering:pix
       <a href="https://github.com/LaxSociety" rel="noopener" target="_blank"><svg aria-hidden="true" width="18" height="18"><use href="#i-gh"/></svg>GitHub</a>
       <a href="https://www.youtube.com/@laxsociety" rel="noopener" target="_blank"><svg aria-hidden="true" width="18" height="18"><use href="#i-yt"/></svg>YouTube</a>
       <a href="https://x.com/lax_society" rel="noopener" target="_blank">𝕏 @lax_society</a>
+      <a href="https://ko-fi.com/laxsociety" rel="noopener" target="_blank">☕ Support</a>
     </nav>
   </div>
 </footer>
@@ -1115,6 +1116,19 @@ var PRODUCTS=[["Gymnom", "Fitness and nutrition planner with an AI coach. iPhone
     else if(ev.key==='ArrowDown'&&hi<hist.length){hi++;input.value=hist[hi]||'';ev.preventDefault();}
   });
 })();
+</script>
+<!-- Ko-fi floating "Support us" button in the site's red (white on #d90429). Deferred so it never blocks the page. -->
+<script src="https://storage.ko-fi.com/cdn/scripts/overlay-widget.js" defer></script>
+<script>
+  addEventListener('DOMContentLoaded', function () {
+    if (!window.kofiWidgetOverlay) return;
+    kofiWidgetOverlay.draw('laxsociety', {
+      'type': 'floating-chat',
+      'floating-chat.donateButton.text': 'Support us ☕',
+      'floating-chat.donateButton.background-color': '#d90429',
+      'floating-chat.donateButton.text-color': '#fff'
+    });
+  });
 </script>
 </body>
 </html>
